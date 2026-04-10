@@ -1,0 +1,9 @@
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/controller/ItemController.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/mapper/ItemMapper.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/domain/po/Item.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/service/IItemService.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/domain/query/ItemPageQuery.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/domain/dto/ItemDTO.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/domain/dto/OrderDetailDTO.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/ItemApplication.java
+/Users/zsy/code/hmall/item-service/src/main/java/com/hmall/item/service/impl/ItemServiceImpl.java
