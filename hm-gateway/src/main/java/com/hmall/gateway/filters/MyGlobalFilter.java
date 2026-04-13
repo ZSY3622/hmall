@@ -60,7 +60,7 @@ public class MyGlobalFilter implements GlobalFilter, Ordered {
         } catch (Exception e) {
             // 如果无效，拦截
             ServerHttpResponse response = exchange.getResponse();
-            response.setRawStatusCode(401);
+            response.setRawStatusCode(401); //返回401 页面
             return response.setComplete();
         }
         // 如果有效，传递用户信息,用户信息加入请求头中
