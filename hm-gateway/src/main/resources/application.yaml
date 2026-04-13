@@ -28,3 +28,15 @@ spring:
           uri: lb://pay-service
           predicates:
             - Path=/pay-orders/**
+
+hm:
+  jwt:
+    location: classpath:hmall.jks
+    alias: hmall
+    password: hmall123
+    tokenTTL: 24h
+  auth:
+    exclude-paths:
+      - /search/**
+      - /users/login
+      - /items/**
